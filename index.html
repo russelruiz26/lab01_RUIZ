@@ -10,41 +10,39 @@
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet">
 
     <style>
+       /* MEMBER 5: CUSTOM STYLING */
+
         body {
             font-family: Arial, sans-serif;
+            background-color: #ffffff;
         }
 
-        .hero {
-            background-color: #eaf2ec;
-            padding: 80px 20px;
+        section {
+            scroll-margin-top: 70px;
         }
 
-        .hero h1 {
-            color: #183b2b;
+        .navbar-brand {
+            letter-spacing: 1px;
         }
 
         .card {
             border: none;
             border-radius: 12px;
-            transition: transform 0.3s;
+            transition: transform 0.3s ease,
+                        box-shadow 0.3s ease;
         }
 
         .card:hover {
             transform: translateY(-5px);
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
         }
 
-        .btn-primary {
-            background-color: #183b2b;
-            border-color: #183b2b;
+        .btn {
+            border-radius: 8px;
         }
 
-        .btn-primary:hover {
-            background-color: #285c43;
-            border-color: #285c43;
-        }
-
-        .about-section {
-            background-color: #f8f9fa;
+        footer {
+            margin-top: 30px;
         }
     </style>
 </head>
@@ -87,16 +85,30 @@
     </section>
 
     <!-- FOOTER -->
-    <footer class="bg-dark text-white text-center py-3">
-        <div class="container">
-            <p class="mb-0">
-                Student Thrift Hub | Group Caralos | 2026
-            </p>
-            <small>
-                Affordable Resources for Every Student.
-            </small>
-        </div>
-    </footer>
+   <!-- MEMBER 5: FOOTER -->
+<footer class="bg-dark text-white text-center py-4">
+
+    <div class="container">
+
+        <h5 class="fw-bold">
+            Student Thrift Hub
+        </h5>
+
+        <p class="mb-2">
+            Affordable Resources for Every Student.
+        </p>
+
+        <p class="mb-0">
+            Group Caralos | 2026
+        </p>
+
+        <small>
+            All Rights Reserved.
+        </small>
+
+    </div>
+
+</footer>
 
     <!-- Bootstrap 5.3.9 JavaScript -->
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
